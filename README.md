@@ -14,7 +14,7 @@ I'm Daniel Trigo. I've been programming since 2006 and have had the opportunity 
 ## ⌨ Programming Languages
 
 <picture>
-  <img alt="Languages" src="https://skillicons.dev/icons?i=c,cpp,python,java,js&perline=" height="100%">
+  <img alt="Languages" src="https://skillicons.dev/icons?i=go,c,cpp,python,java,js&perline=" height="100%">
 </picture>
 
 ## 🌐 Web Development
